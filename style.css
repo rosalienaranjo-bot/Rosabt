@@ -1,0 +1,326 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: #172554;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 55px 8%;
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* HOME */
+.hero {
+    background: linear-gradient(120deg, #172554, #2563eb);
+    color: white;
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #172554;
+    padding: 12px 23px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 4px;
+}
+
+.btn:hover {
+    background: #7dd3fc;
+}
+
+.secondary {
+    background: #e2e8f0;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 12px;
+}
+
+/* DASHBOARD */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat h3 {
+    color: #2563eb;
+    font-size: 27px;
+}
+
+/* PROGRESS BAR */
+.progress {
+    background: #ddd;
+    height: 13px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.progress-bar {
+    background: #2563eb;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+/* LOGIN */
+.login-box {
+    background: white;
+    padding: 25px;
+    max-width: 400px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* PRACTICE EDITOR */
+.editor {
+    background: #172554;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+textarea {
+    width: 100%;
+    min-height: 190px;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 6px;
+    border: none;
+    background: #0f172a;
+    color: #7dd3fc;
+    font-family: monospace;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.output {
+    background: white;
+    color: #222;
+    min-height: 100px;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 6px;
+    overflow: auto;
+}
+
+iframe {
+    width: 100%;
+    min-height: 180px;
+    border: 1px solid #ddd;
+    background: white;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+/* LESSON LEVELS */
+.level {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.beginner {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.intermediate {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.advanced {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* LEADERBOARD */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #172554;
+    color: white;
+}
+
+/* PROFILE */
+.profile {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+.avatar {
+    background: #dbeafe;
+    color: #172554;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+}
+
+/* MESSAGES */
+.message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    th, td {
+        padding: 9px;
+        font-size: 13px;
+    }
+}
