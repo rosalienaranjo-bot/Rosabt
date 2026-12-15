@@ -1,96 +1,104 @@
-/* MOBILE NAVIGATION */
 
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeStart | Coding Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-if (menuToggle && navLinks) {
+<header>
+    <div class="logo">Code<span>Start.</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#login">Login</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="project.html">Projects</a>
+    </nav>
+</header>
 
-menuToggle.addEventListener("click", () => {
+<section class="hero" id="home">
+    <h1>Welcome to CodeStart!</h1>
+    <p>
+        Learn programming, practice coding, solve challenges,
+        and improve your coding skills one step at a time.
+    </p>
+    <a href="project.html#lessons" class="btn">Start Learning</a>
+</section>
 
-const isOpen = navLinks.classList.toggle("open");
+<section id="login">
+    <h2>Login / Sign Up</h2>
 
-menuToggle.setAttribute(
-  "aria-expanded",
-  isOpen
-);
+    <div class="login-box">
+        <h3>Student Login</h3>
 
-menuToggle.setAttribute(
-  "aria-label",
-  isOpen
-    ? "Close navigation menu"
-    : "Open navigation menu"
-);
+        <input type="text" id="studentName"
+            placeholder="Enter your name">
 
-menuToggle.textContent = isOpen ? "✕" : "☰";
+        <input type="email" id="studentEmail"
+            placeholder="Enter your email">
 
-});
+        <button class="btn" onclick="login()">Login</button>
 
-/* Close menu when a navigation link is clicked */
+        <button class="btn secondary" onclick="logout()">Logout</button>
 
-navLinks.querySelectorAll("a").forEach((link) => {
+        <p class="message" id="loginMessage"></p>
+    </div>
+</section>
 
-link.addEventListener("click", () => {
+<section id="dashboard">
+    <h2>Student Dashboard</h2>
 
-  navLinks.classList.remove("open");
+    <div class="stats">
+        <div class="stat">
+            <h3 id="points">0</h3>
+            <p>Total Points</p>
+        </div>
 
-  menuToggle.setAttribute(
-    "aria-expanded",
-    "false"
-  );
+        <div class="stat">
+            <h3 id="completed">0</h3>
+            <p>Completed Lessons</p>
+        </div>
 
-  menuToggle.setAttribute(
-    "aria-label",
-    "Open navigation menu"
-  );
+        <div class="stat">
+            <h3 id="challenges">0</h3>
+            <p>Challenges Completed</p>
+        </div>
+    </div>
 
-  menuToggle.textContent = "☰";
+    <div class="card">
+        <h3>Learning Progress</h3>
+        <p id="progressText">0% Completed</p>
 
-});
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
 
-});
+    <br>
 
-/* Close menu when clicking outside */
+    <div class="card">
+        <h3>Daily Coding Challenge</h3>
+        <p>Challenge: Create a program that displays Hello World!</p>
 
-document.addEventListener("click", (event) => {
+        <button class="btn" onclick="dailyChallenge()">
+            Complete Challenge
+        </button>
 
-const clickedInsideMenu =
-  navLinks.contains(event.target);
+        <p id="challengeMessage" class="message"></p>
+    </div>
 
-const clickedMenuButton =
-  menuToggle.contains(event.target);
+    <br>
+    <a href="project.html" class="btn">Go to Coding Practice</a>
+</section>
 
-if (
-  !clickedInsideMenu &&
-  !clickedMenuButton &&
-  navLinks.classList.contains("open")
-) {
+<footer>
+    <p>© 2026 CodeStart Coding Practice Website</p>
+    <p>Learn • Practice • Improve</p>
+</footer>
 
-  navLinks.classList.remove("open");
-
-  menuToggle.setAttribute(
-    "aria-expanded",
-    "false"
-  );
-
-  menuToggle.setAttribute(
-    "aria-label",
-    "Open navigation menu"
-  );
-
-  menuToggle.textContent = "☰";
-
-}
-
-});
-
-}
-
-/*
-AUTOMATIC COPYRIGHT YEAR
-*/
-
-const yearElement = document.getElementById("year");
-
-if (yearElement) {
-yearElement.textContent = new Date().getFullYear();
-}
+<script src="script.js"></script>
+</body>
+</html>
