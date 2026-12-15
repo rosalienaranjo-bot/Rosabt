@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeStart | Coding Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Code<span>Start.</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#dashboard">Dashboard</a>
+        <a href="#practice">Practice</a>
+        <a href="#lessons">Lessons</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#profile">Profile</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Coding Practice Projects</h1>
+    <p>Practice programming and improve your coding skills.</p>
+    <a href="#practice" class="btn">Start Practicing</a>
+</section>
+
+<!-- CODING PRACTICE -->
+<section id="practice">
+    <h2>Coding Practice Area</h2>
+
+    <div class="editor">
+        <h3>HTML Code Editor</h3>
+        <p>Write your HTML code below and click Run Code.</p>
+
+        <textarea id="codeEditor"><h1>Hello World!</h1>
+<p>Welcome to CodeStart.</p>
+<button>Click Me</button></textarea>
+
+        <button class="btn" onclick="runCode()">Run Code</button>
+
+        <button class="btn" onclick="checkCode()">
+            Check Code
+        </button>
+
+        <button class="btn" onclick="resetCode()">
+            Reset
+        </button>
+
+        <div class="output">
+            <h3>Output Preview</h3>
+            <iframe id="preview" sandbox="allow-scripts"></iframe>
+        </div>
+
+        <p id="codeMessage" class="message"></p>
+    </div>
+</section>
+
+<!-- LESSONS -->
+<section id="lessons">
+    <h2>Programming Lessons</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <span class="level beginner">Beginner</span>
+            <h3>HTML Basics</h3>
+            <p>Learn headings, paragraphs, links, and images.</p>
+            <button class="btn" onclick="completeLesson(1)">
+                Complete Lesson
+            </button>
+        </div>
+
+        <div class="card">
+            <span class="level beginner">Beginner</span>
+            <h3>CSS Basics</h3>
+            <p>Learn colors, fonts, borders, and layouts.</p>
+            <button class="btn" onclick="completeLesson(2)">
+                Complete Lesson
+            </button>
+        </div>
+
+        <div class="card">
+            <span class="level intermediate">Intermediate</span>
+            <h3>JavaScript</h3>
+            <p>Learn variables, functions, and events.</p>
+            <button class="btn" onclick="completeLesson(3)">
+                Complete Lesson
+            </button>
+        </div>
+
+        <div class="card">
+            <span class="level advanced">Advanced</span>
+            <h3>Web Development</h3>
+            <p>Practice building interactive websites.</p>
+            <button class="btn" onclick="completeLesson(4)">
+                Complete Lesson
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- LEADERBOARD -->
+<section id="leaderboard">
+    <h2>Leaderboard</h2>
+
+    <table>
+        <tr>
+            <th>Rank</th>
+            <th>Student Name</th>
+            <th>Points</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Alex</td>
+            <td>950</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Maria</td>
+            <td>850</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>John</td>
+            <td>700</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td id="leaderName">Student</td>
+            <td id="leaderPoints">0</td>
+        </tr>
+    </table>
+</section>
+
+<!-- PROFILE -->
+<section id="profile">
+    <h2>My Profile</h2>
+
+    <div class="profile">
+        <div class="avatar">👨‍💻</div>
+
+        <h3 id="profileName">Student Name</h3>
+        <p id="profileEmail">student@email.com</p>
+
+        <hr style="margin:15px 0">
+
+        <p>Achievement: Beginner Coder</p>
+        <p id="profilePoints">Total Points: 0</p>
+        <p id="profileLessons">Completed Lessons: 0</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 CodeStart Coding Practice Website</p>
+    <p>Learn • Practice • Improve</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
